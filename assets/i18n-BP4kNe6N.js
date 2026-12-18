@@ -21,8 +21,8 @@
         e.ep = !0;
         let n = t(e);
         fetch(e.href, n)
-    }
-})();
+    } 
+})(); 
 var e = {
         couple: {
             groom: {
