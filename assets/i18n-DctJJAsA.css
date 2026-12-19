@@ -4230,7 +4230,7 @@ body {
 .paper__person b {
     font-family: var(--f-moul);
     padding: .2em .25em .05em;
-    font-size: clamp(1.25rem, 3vw, 1.5rem);
+    font-size: clamp(0.25rem, 4vw, 1.5rem);
     font-weight: 400;
     line-height: 2.2;
     display: inline-block

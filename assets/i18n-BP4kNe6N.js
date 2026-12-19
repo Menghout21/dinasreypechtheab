@@ -85,14 +85,14 @@ var e = {
             }
         },
         contacts: [{ 
-            label: `096 7 717 278`,
-            tel: `+855967717278`
+            label: `068 229 009`,
+            tel: `+855968229009`
         }, {
             label: `010 241 991`,
             tel: `+85510241991`
         }],
         programme: [{
-            km: `កម្មវិធីទី១ ថ្ងៃអង្គារ ទី១៩ ខែមករា ឆ្នាំ២០២៧`,
+            km: `កម្មវិធីថ្ងៃទី១ ថ្ងៃអង្គារ ទី១៩ ខែមករា ឆ្នាំ២០២៧`,
             en: `Day 1 · Tuesday 19 January 2027`,
             rows: [{
                 t: `02:30`,
@@ -126,7 +126,7 @@ var e = {
                 en: `Bok Leak ceremony`
             }]
         }, {
-            km: `កម្មវិធីទី២ ថ្ងៃពុធ ទី២០ ខែមករា ឆ្នាំ២០២៧`,
+            km: `កម្មវិធីថ្ងៃទី២ ថ្ងៃពុធ ទី២០ ខែមករា ឆ្នាំ២០២៧`,
             en: `Day 2 · Wednesday 20 January 2027`,
             rows: [{
                 t: `07:00`,
@@ -263,7 +263,7 @@ var e = {
             share: `ចែករំលែក`,
             dateTbc: `* កាលបរិច្ឆេទកំពុងរង់ចាំការបញ្ជាក់`,
             music: `តន្ត្រី`,
-            galleryKicker: `វិចិត្រសាលរូបភាព`,
+            galleryKicker: `វិចិត្រសាល`,
             weddingInvitation: `The Wedding Invitation`,
             dayLabel: `ថ្ងៃ`,
             dateLabel: `ទី`,
