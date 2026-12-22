@@ -45,7 +45,7 @@ var e = {
                     en: `Mr. Ou TangIav`
                 },
                 mother: {
-                    km: `អ្នកស្រី កឹម គឹមហ៊ាន`,
+                    km: `លោកស្រី កឹម គឹមហ៊ាន`,
                     en: `Mrs. Koem Kimhean`
                 }
             },
@@ -55,7 +55,7 @@ var e = {
                     en: `Mr. Seat Soeun`
                 },
                 mother: {
-                    km: `អ្នកស្រី ស វី`,
+                    km: `លោកស្រី ស វី`,
                     en: `Mrs. Sar Vy`
                 }
             }
@@ -88,7 +88,7 @@ var e = {
             label: `068 229 009`,
             tel: `+855968229009`
         }, {
-            label: `010 241 991`,
+            label: `010 241 991`,  
             tel: `+85510241991`
         }],
         programme: [{
@@ -188,7 +188,7 @@ var e = {
                 qr: `/gift/aba.webp`
             }]
         },
-        music: `../audio/ម្ចាស់បេះដូង.mp3`,
+        music: `../audio/អប្សរលើដី.mp3`,
         siteUrl: `    `
     },
     t = {
@@ -284,7 +284,7 @@ var e = {
             cardBody: `on the Auspicious Occasion of the Wedding Reception of our Children`,
             cardSon: `Our son`,
             cardDaughter: `Our daughter`,
-            cardWhen: `Which will be held on Sunday 15th November 2026, 4:00 pm, at The Bride’s House, Preakho Lich 1 Village, Preakho Commune, Takhmao District, Kandal Province. (Please see the map) Thank you!`,
+            cardWhen: `Which will be held on Wednesday, 20th January 2027, at 5:00 pm, at The Bride’s House, Tumnob Village, Roka Krau Commune, Doun Kaev District, Takeo Province. (Please see the map)Thank you!`,
             programmeCardTitle: `The Wedding Ceremonies`,
             timeWord: ``,
             contactTitle: `Host contact numbers`,
@@ -393,7 +393,7 @@ function s(e, t) {
         weekdayShort: a[n.wd],
         day: r(String(n.day).padStart(2, `0`)),
         month: i[n.m],
-        year: r(n.y)
+        year: r(n.y) 
     };
     let s = new Date(Date.UTC(n.y, n.m, n.day));
     return {
